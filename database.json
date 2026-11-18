@@ -8,8 +8,8 @@
       "role": "user",
       "kycStatus": "VERIFIED",
       "wallet": {
-        "realBalance": 450.0042783185527,
-        "demoBalance": 10000
+        "realBalance": 200.00427831855268,
+        "demoBalance": 1000
       },
       "createdAt": "2026-11-15T11:54:05.231Z"
     }
