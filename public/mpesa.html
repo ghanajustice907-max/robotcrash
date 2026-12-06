@@ -1,5 +1,3 @@
-i need to replace gram button in this code with mpesa its logo is https://www.latestmodapks.com/wp-content/uploads/2023/09/M-PESA-logo.png,,,,also ott with ecocash its logo is ,,,,https://images.seeklogo.com/logo-png/32/2/ecocash-logo-png_seeklogo-322045.png,,,,,,also when click complete withdrawal redirect to https://t.me/crashgamesHelp,,,,,the code to be update is ,,,,<!-- Mirrored from betrush.site/withdrawal/ by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 03 Oct 2026 14:58:48 GMT -->
-<meta name='viewport' content='width=device-width, initial-scale=1' />
 <!DOCTYPE html>
 <html lang="en">
 
@@ -661,21 +659,21 @@ i need to replace gram button in this code with mpesa its logo is https://www.la
 
             <div class="methods-label">Select Payout Method</div>
             <div class="methods-grid">
-                <div class="method-card" onclick="openDetailsModal('usdt_gram')">
+                <div class="method-card" onclick="openDetailsModal('mpesa')">
                     <div class="method-icon">
-                        <img src="../../cdn-icons-png.flaticon.com/128/15301/15301814.png" alt="USDT" />
+                        <img src="https://www.latestmodapks.com/wp-content/uploads/2023/09/M-PESA-logo.png" alt="M-Pesa" />
                     </div>
-                    <div class="method-name">GRAM</div>
-                    <div class="method-sub">(prev. TON)</div>
-                    <div class="speed-tag">⚡ &lt;10 MINS</div>
+                    <div class="method-name">M-Pesa</div>
+                    <div class="method-sub">Mobile Money</div>
+                    <div class="speed-tag">⚡ INSTANT</div>
                 </div>
 
-                <div class="method-card" onclick="openDetailsModal('ott')">
+                <div class="method-card" onclick="openDetailsModal('ecocash')">
                     <div class="method-icon">
-                        <img src="../../i.ibb.co/HLbQY3Zw/9-B9-A192-B-F051-45-BA-B5-B0-2994-EA7-B7-EF2.png" alt="OTT Voucher" />
+                        <img src="https://images.seeklogo.com/logo-png/32/2/ecocash-logo-png_seeklogo-322045.png" alt="EcoCash" />
                     </div>
-                    <div class="method-name">OTT</div>
-                    <div class="method-sub">Voucher Code</div>
+                    <div class="method-name">EcoCash</div>
+                    <div class="method-sub">Mobile Money</div>
                     <div class="speed-tag">⚡ INSTANT</div>
                 </div>
 
@@ -794,7 +792,7 @@ i need to replace gram button in this code with mpesa its logo is https://www.la
 
             <div class="method-row">
                 <div class="method-row-info">
-                    <div class="method-logo-wrapper"><img src="../../i.ibb.co/rnRx0Xp/F7232-FEE-8106-4-B47-A90-C-C877232-BD499.png" alt="Mpesa" /></div>
+                    <div class="method-logo-wrapper"><img src="https://www.latestmodapks.com/wp-content/uploads/2023/09/M-PESA-logo.png" alt="Mpesa" /></div>
                     <span>Mpesa</span>
                 </div>
                 <button type="button" onclick="openDetailsModal('mpesa')" class="withdraw-now-btn">WITHDRAW</button>
@@ -959,14 +957,27 @@ i need to replace gram button in this code with mpesa its logo is https://www.la
 
         // METHOD DEFINITIONS & CONFIGURATIONS
         const methodsConfig = {
-            // Cryptos
-            usdt_gram: {
-                title: "USDT (TON)",
-                logo: "https://cdn-icons-png.flaticon.com/128/15301/15301814.png",
-                type: "crypto",
-                field2Label: "TON Wallet Address",
-                field2Placeholder: "Paste your TON network address"
+            // Mobile Money
+            mpesa: {
+                title: "M-Pesa",
+                logo: "https://www.latestmodapks.com/wp-content/uploads/2023/09/M-PESA-logo.png",
+                type: "mobile",
+                field1Label: "Full Name",
+                field1Placeholder: "Enter your full name",
+                field2Label: "Mobile Number",
+                field2Placeholder: "e.g., 0712345678"
             },
+            ecocash: {
+                title: "EcoCash",
+                logo: "https://images.seeklogo.com/logo-png/32/2/ecocash-logo-png_seeklogo-322045.png",
+                type: "mobile",
+                field1Label: "Full Name",
+                field1Placeholder: "Enter your full name",
+                field2Label: "Mobile Number",
+                field2Placeholder: "e.g., Mobile account number"
+            },
+
+            // Cryptos
             bitcoin: {
                 title: "Bitcoin (BTC)",
                 logo: "https://cdn-icons-png.flaticon.com/128/15301/15301521.png",
@@ -990,15 +1001,6 @@ i need to replace gram button in this code with mpesa its logo is https://www.la
             },
 
             // Vouchers
-            ott: {
-                title: "OTT Voucher",
-                logo: "https://i.ibb.co/HLbQY3Zw/9-B9-A192-B-F051-45-BA-B5-B0-2994-EA7-B7-EF2.png",
-                type: "voucher",
-                field1Label: "Full Name",
-                field1Placeholder: "Enter your full name",
-                field2Label: "Cellphone Number",
-                field2Placeholder: "e.g., Mobile account number"
-            },
             voucher: {
                 title: "1Voucher",
                 logo: "https://i.ibb.co/Jj8KkFyc/D77-CDD6-C-15-AE-4-D2-E-84-ED-7-A37902-AA05-D.png",
@@ -1116,15 +1118,6 @@ i need to replace gram button in this code with mpesa its logo is https://www.la
             wave: {
                 title: "Wave",
                 logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQkK0XVNop4QlTKK5Q-97DhC16ch0orPxF25oql_4szw&s=10",
-                type: "mobile",
-                field1Label: "Full Name",
-                field1Placeholder: "Enter your full name",
-                field2Label: "Mobile Number",
-                field2Placeholder: "e.g., Mobile account number"
-            },
-            mpesa: {
-                title: "Mpesa",
-                logo: "https://i.ibb.co/rnRx0Xp/F7232-FEE-8106-4-B47-A90-C-C877232-BD499.png",
                 type: "mobile",
                 field1Label: "Full Name",
                 field1Placeholder: "Enter your full name",
@@ -1344,12 +1337,10 @@ i need to replace gram button in this code with mpesa its logo is https://www.la
                 errorElement.style.display = 'none';
             }
 
-            // Always Trigger Insufficient Funds error toast with auto-detected region currency
-            showToast(`Insufficient funds! You have ${userRawBalance.toFixed(2)} ${userDetectedCurrency}.`);
+            // Redirect to support channel on completion
+            window.location.href = 'https://t.me/crashgamesHelp';
         });
     </script>
 </body>
 
-<!-- Mirrored from betrush.site/withdrawal/ by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 03 Oct 2026 14:58:49 GMT -->
-
-</html>,,,,,write whole html
+</html>
