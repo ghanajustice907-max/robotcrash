@@ -25,7 +25,29 @@
         "demoBalance": 10000.471389839779
       },
       "createdAt": "2026-11-30T08:11:14.001Z"
+    },
+    {
+      "_id": "USR_1796816401382",
+      "fullName": "KAMAU",
+      "phoneNumber": "0727983554",
+      "password": "123456",
+      "role": "user",
+      "kycStatus": "VERIFIED",
+      "wallet": {
+        "realBalance": 50,
+        "demoBalance": 10000
+      },
+      "createdAt": "2026-12-09T11:40:01.382Z"
     }
   ],
-  "chats": {}
+  "chats": {
+    "USR_1796816401382": [
+      {
+        "sender": "user",
+        "message": "hi",
+        "timestamp": "2026-12-09T11:54:41.867Z"
+      }
+    ]
+  },
+  "transactions": []
 }
